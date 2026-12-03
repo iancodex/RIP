@@ -1,23 +1,3 @@
-"""
-RIP Simulator — projeto acadêmico em arquivo único
-==================================================
-
-Implementa uma simulação didática do RIP (Routing Information Protocol):
-1. Cadastro de roteadores e enlaces;
-2. Inicialização das tabelas de roteamento;
-3. Troca periódica/síncrona de vetores entre vizinhos;
-4. Atualização pela métrica de saltos;
-5. Repetição até a convergência;
-6. Falha e recuperação de enlaces;
-7. Limite de 15 saltos (16 = inalcançável);
-8. Desafios adicionais: Split Horizon e Poison Reverse.
-
-Não é uma implementação interoperável do protocolo RIP real. O programa simula
-seu comportamento essencial em memória, sem sockets ou pacotes UDP.
-
-Execução:
-    python rip.py
-"""
 
 from dataclasses import dataclass
 from typing import Dict, Optional, List, Tuple
